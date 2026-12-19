@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 65 1290 347" width="1290" height="347">
+  <title>XMatch League — Diseño 04</title>
+  <desc>Logotipo vectorial de cuatro colores sólidos, con fondo transparente y letras convertidas en trazados.</desc>
+  <g id="x-symbol">
+    <!-- Silueta principal y facetas de color, sin degradados -->
+    <path id="x-base" fill="#034D40" d="M211 87H368L408 148 486 87H606L448 209 533 322H416L381 271 290 334 105 388 339 209 296 144Z"/>
+    <path id="x-highlight" fill="#00EDBC" d="M211 87H368L408 148 486 87H606L339 209 296 144Z"/>
+    <path id="x-middle" fill="#00A889" d="M606 87 448 209 105 388 339 209Z"/>
+    <path id="x-speed-lines" fill="#00A889" d="M112 199 165 173H290L308 199ZM112 223H286L251 250H142Z"/>
+  </g>
+  <g id="match-lettering" fill="#000000" fill-rule="evenodd">
+    <path id="letter-M" d="M506 257 549 157 576 134H602L625 200 700 134H751L684 290H637L672 207 599 272 576 203 539 290H528Z"/>
+    <path id="letter-A" d="M685 290 807 134H866L879 290H828L826 256H761L735 290ZM786 220H825L823 173Z"/>
+    <path id="letter-T" d="M902 134H1047L1021 172H981L931 290H884L933 172H877Z"/>
+    <path id="letter-C" d="M1070 134H1184L1161 172H1080L1051 241H1140L1113 290H1012L997 256 1038 159Z"/>
+    <path id="letter-H" d="M1195 134H1241L1218 188H1279L1301 134H1348L1282 290H1236L1263 226H1202L1175 290H1129Z"/>
+  </g>
+  <g id="league-lettering" fill="#000000" fill-rule="evenodd">
+    <path id="line-left" d="M293 369 485 357 475 379Z"/>
+    <path id="letter-L" d="M541 341H556L540 377H571L566 389H523Z"/>
+    <path id="letter-E1" d="M623 341H667L662 353H633L630 359H656L652 370H625L622 377H653L648 389H603Z"/>
+    <path id="letter-A2" d="M686 389 723 341H742L748 389H732L731 379H708L701 389ZM716 369H730L728 352Z"/>
+    <path id="letter-G" d="M814 341H848L843 352H816Q811 352 809 357L801 373Q799 377 804 377H817Q821 377 823 372L824 370H813L818 359H841L833 377Q827 389 814 389H793Q779 389 784 376L793 355Q799 341 814 341Z"/>
+    <path id="letter-U" d="M888 341H904L891 372Q889 377 894 377H907Q912 377 914 372L926 341H941L926 377Q920 389 907 389H884Q871 389 875 377Z"/>
+    <path id="letter-E2" d="M980 341H1026L1021 352H991L988 359H1014L1010 370H983L980 377H1011L1007 389H962Z"/>
+    <path id="line-right" d="M1075 357 1264 369 1065 379Z"/>
+  </g>
+</svg>
